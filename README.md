@@ -23,7 +23,6 @@ The project focuses on practical networking concepts including:
 | File | Description |
 |---|---|
 | `SMALL OFFICE.pkt` | Cisco Packet Tracer network simulation |
-| `992510170066_79_86_CN_PBL.docx` | Project report describing the design, methodology, implementation, testing, results, limitations, and future scope |
 
 ## Tools and Technologies
 
