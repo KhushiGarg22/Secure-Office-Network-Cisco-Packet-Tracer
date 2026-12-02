@@ -114,22 +114,12 @@ Possible extensions identified in the project report include:
 - VPN for secure remote access
 - IDS/IPS and network monitoring
 
-## Team
-
-This was a team project completed by:
-
-- **Khushi Garg** — Network design and IP addressing
-- **Jyoti Singh** — Router and switch configuration
-- **Khushi Varshney** — Testing and simulation
-
-Please confirm that all team members are comfortable with their names and contributions being published in a public repository.
 
 ## Academic Project
 
 **Course:** Computer Network  
 **Course code:** 24M11CA117  
-**Programme:** Master of Computer Applications (MCA)  
-**Institution:** Jaypee Institute of Information Technology, Noida  
+**Programme:** Master of Computer Applications (MCA)    
 **Academic year:** 2025–26
 
 ---
